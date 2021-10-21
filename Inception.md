@@ -1,3 +1,7 @@
 # Inception
-
+## Backlog
+Asignación por persona por 3 sprints
 https://team-1618171251165.atlassian.net/jira/software/projects/BAC/boards/3
+
+## Diseño de la UI
+https://www.figma.com/file/b3fLMqidKOMy2XciwzRyKW/vinilosApp?node-id=0%3A1
