@@ -1,7 +1,8 @@
 # Inception
 ## Backlog
 Asignación por persona por 3 sprints
-https://team-1618171251165.atlassian.net/jira/software/projects/BAC/boards/3
+
+[Jira](https://team-1618171251165.atlassian.net/jira/software/projects/BAC/boards/3)
 
 ## Estimación 
 El cálculo de los puntos de historia se hizo con la herramienta de planning poker
@@ -13,4 +14,4 @@ El cálculo de los puntos de historia se hizo con la herramienta de planning pok
 [ Estimación detalle historias - velocidad](https://uniandes-my.sharepoint.com/:x:/g/personal/c_almeidam_uniandes_edu_co/EUvmAds25ydPkYOmLIaBDFMBiK1aVWF-feiIJHjEnYShxw?e=JFyWzc)
 
 ## Diseño de la UI
-https://www.figma.com/file/b3fLMqidKOMy2XciwzRyKW/vinilosApp?node-id=0%3A1
+[Figma](https://www.figma.com/file/b3fLMqidKOMy2XciwzRyKW/vinilosApp?node-id=0%3A1)
