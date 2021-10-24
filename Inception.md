@@ -18,7 +18,7 @@ Para la estimación de los puntos de historia de usuario, se hizo uso de la herr
 [Figma](https://www.figma.com/file/b3fLMqidKOMy2XciwzRyKW/vinilosApp?node-id=0%3A1)
 
 ## Bitácora reunion inception semana 1
-https://uniandes-my.sharepoint.com/:w:/g/personal/pa_cardenasg1_uniandes_edu_co/Ee0vcpMq_whFjxge1oEoqpwB7dIIV5vty50CKA6fuYlrlw?e=RnhSvo
+[Bitácora semana 1](https://uniandes-my.sharepoint.com/:w:/g/personal/pa_cardenasg1_uniandes_edu_co/Ee0vcpMq_whFjxge1oEoqpwB7dIIV5vty50CKA6fuYlrlw?e=RnhSvo)
 
 ## Video reunion inception semana 2
 https://www.youtube.com/watch?v=XHVYhI3k_H4
