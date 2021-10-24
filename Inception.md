@@ -1,6 +1,6 @@
 # Inception
 ## Backlog
-Asignación por persona por 3 sprints.
+Asignación de historias de usuario y tareas por persona para 3 sprints de desarrollo.
 Para ingresar por favor acceder con usuario de Camilo Vasquez.
 
 [Jira](https://team-1618171251165.atlassian.net/jira/software/projects/BAC/boards/3)
