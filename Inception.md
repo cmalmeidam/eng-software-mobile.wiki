@@ -15,3 +15,6 @@ El cálculo de los puntos de historia se hizo con la herramienta de planning pok
 
 ## Diseño de la UI
 [Figma](https://www.figma.com/file/b3fLMqidKOMy2XciwzRyKW/vinilosApp?node-id=0%3A1)
+
+## Video Reunion inception semana 2
+https://www.youtube.com/watch?v=XHVYhI3k_H4
