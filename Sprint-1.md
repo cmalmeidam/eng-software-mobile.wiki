@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=4AVm3nu4LjY
 <img src="images/sprint1avance/ClassDiagram.jpeg">
 ## Diagrama de Contexto
 <img src="images/sprint1avance/ContextDiagram.jpeg">
-
-![](../images/sprint1avance/ComponentDiagram.jpeg)
-
-![](../images/sprint1avance/PackageDiagram.jpeg)
+## Diagrama de Componentes
+<img src="images/sprint1avance/ComponentDiagram.jpeg">
+## Diagrama de Paquetes
+<img src="images/sprint1avance/PackageDiagram.jpeg">
