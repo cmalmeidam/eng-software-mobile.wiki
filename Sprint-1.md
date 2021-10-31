@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=4AVm3nu4LjY
 ## Diagrama de Clases
 <img src="images/sprint1avance/ClassDiagram.jpeg">
 ## Diagrama de Contexto
-<img src="../images/sprint1avance/ContextDiagram.jpeg">
+<img src="images/sprint1avance/ContextDiagram.jpeg">
 
 ![](../images/sprint1avance/ComponentDiagram.jpeg)
 
