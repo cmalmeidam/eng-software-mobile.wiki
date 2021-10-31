@@ -10,15 +10,15 @@ https://www.youtube.com/watch?v=4AVm3nu4LjY
 ***
 
 ## Diagrama de Contexto
-<img src="images/sprint1avance/ContextDiagram.jpeg">
+<img src="images/sprint1avance/ContextDiagram.jpg">
 
 ***
 
 ## Diagrama de Componentes
-<img src="images/ComponentDiagram.jpeg">
+<img src="images/sprint1avance/ComponentDiagram.jpg">
 
 
 ***
 
 ## Diagrama de Paquetes
-<img src="images/sprint1avance/PackageDiagram.jpeg">
+<img src="images/sprint1avance/PackageDiagram.jpg">
