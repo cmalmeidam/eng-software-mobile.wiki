@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=4AVm3nu4LjY
 ***
 
 ## Diagrama de Componentes
-<img src="images/sprint1avance/ComponentDiagram.jpeg">
+<img src="images/ComponentDiagram.jpeg">
 
 
 ***
