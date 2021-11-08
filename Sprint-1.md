@@ -27,7 +27,7 @@ https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EeE
 ***
 
 ## Diagrama de Componentes
-<img src="images/sprint1avance/ComponentDiagramV2.jpg">
+<img src="images/sprint1avance/Component DiagramV2.jpg">
 
 
 ***
