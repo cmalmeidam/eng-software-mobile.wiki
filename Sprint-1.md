@@ -10,7 +10,10 @@ https://www.youtube.com/watch?v=92fpQOiRfoU
 ## Link a documento con la estrategia de pruebas
 https://uniandes-my.sharepoint.com/:w:/g/personal/c_almeidam_uniandes_edu_co/Ed0ijtQdDZhEt9mlAeko0fgBcoC4ia0hI8L2kKdXdKSXPg?e=8LfHAl 
 
-## Link a inventario de las pruebas exploratorias
+## Link a inventario de las pruebas exploratorias manuales
+https://uniandes-my.sharepoint.com/:x:/g/personal/c_almeidam_uniandes_edu_co/EU62FNWrWANLpX2wVr4MR0kBpALOYJEsuiCAGqjYA21Ngw?e=zBm0bR
+
+## Link a inventario de las pruebas e2e con Espresso
 https://uniandes-my.sharepoint.com/:x:/g/personal/c_almeidam_uniandes_edu_co/ESxE8UbPVtNNv3lMT9cHzU0B9AROa84txzFbr99-JHWPZQ?e=FQB0XB
 
 ## Link a documento de arquitectura avance sprint 1
