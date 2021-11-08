@@ -2,7 +2,7 @@
 
 ## Apk sprint 1
 
-[Apk-sprint1](https://uniandes-my.sharepoint.com/personal/c_almeidam_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fc%5Falmeidam%5Funiandes%5Fedu%5Fco%2FDocuments%2FCiclo%5F4%2FGrupo%5FIng%5FSoftwate%5FApp%5FM%C3%B3viles%2FSemana4%2Fapk%2Dsprint1)
+Revisar en el [release-sprint1](https://github.com/cmalmeidam/eng-software-mobile/releases/tag/release-sprint1) o descargar [Apk-sprint1](https://uniandes-my.sharepoint.com/personal/c_almeidam_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fc%5Falmeidam%5Funiandes%5Fedu%5Fco%2FDocuments%2FCiclo%5F4%2FGrupo%5FIng%5FSoftwate%5FApp%5FM%C3%B3viles%2FSemana4%2Fapk%2Dsprint1)
 
 ## Reunion de equipo Sprint 1 Avance Semana 3
 
