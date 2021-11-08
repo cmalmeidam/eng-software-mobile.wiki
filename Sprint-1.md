@@ -27,10 +27,10 @@ https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EeE
 ***
 
 ## Diagrama de Componentes
-<img src="images/sprint1avance/ComponentDiagram.jpg">
+<img src="images/sprint1avance/ComponentDiagramV2.jpg">
 
 
 ***
 
 ## Diagrama de Paquetes
-<img src="images/sprint1avance/PackageDiagram.jpg">
+<img src="images/sprint1avance/PackageDiagramV2.jpg">
