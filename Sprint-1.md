@@ -5,6 +5,7 @@
 https://www.youtube.com/watch?v=4AVm3nu4LjY
 
 # Reunion de equipo Sprint 1 Planeacion Semana 4
+https://www.youtube.com/watch?v=92fpQOiRfoU
 
 ## Link a documento con la estrategia de pruebas
 https://uniandes-my.sharepoint.com/:w:/g/personal/c_almeidam_uniandes_edu_co/Ed0ijtQdDZhEt9mlAeko0fgBcoC4ia0hI8L2kKdXdKSXPg?e=8LfHAl 
