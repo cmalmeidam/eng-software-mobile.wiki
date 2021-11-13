@@ -14,8 +14,8 @@ Esto se puede ver representado en el siguiente link:
 
 ### BurnDown Chart
 De la gráfica se puede observar que el 100% de las historias se cerraron al final del sprint, no hubo cierres anteriores, lo que se puede explicar teniendo en cuenta que las historias tenián un esfuerzo de 5SP cada una planeados para 16 horas, 8 por semana.
-<img src="images/sprint2avance/burndownChart.jpg">
+<img src="images/sprint2avance/burndownChart.JPG">
 
 ### Velocity Chart
 De la gráfica se puede observar de 15 puntos de historia planeadas para el sprint 1, se logró el criterio de donde para los 15 puntos de historia, esto nos arroja un 100% de cumplimiento frente a lo comprometido.
-<img src="images/sprint2avance/velocityChart.jpg">
+<img src="images/sprint2avance/velocityChart.JPG">
