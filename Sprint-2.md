@@ -23,5 +23,3 @@ De la gráfica se puede observar de 15 puntos de historia planeadas para el spri
 ### Reunion del equipo planeacion semana 5
 https://www.youtube.com/watch?v=92fpQOiRfoU
 
-### Retrospectiva Sprint 1
-https://www.youtube.com/watch?v=JNdSGhAVkKA
