@@ -11,7 +11,7 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/c_almeidam_uniandes_edu_co/EU5
 https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EX17jBYxo2NNsL7yqHXkZO0BEAN7VJUYPWhpFNjSJGe8Bw?e=MeNK23
 
 ### Diagrama de Clases
-<img src="images/sprint1avance/ClassDiagram.jpeg">
+<img src="images/sprint2avance/ClassDiagram.jpeg">
 
 ***
 
