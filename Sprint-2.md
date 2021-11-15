@@ -1,5 +1,3 @@
-# Sprint 2
-
 ## Reunion del equipo sprint 2 semana 5
 https://www.youtube.com/watch?v=92fpQOiRfoU
 
