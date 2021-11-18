@@ -4,10 +4,10 @@ Se puede observar en el NetworkServiceAdapter donde se utilizó una función sus
 Esto se aplicó para la obtención de listado de artistas, álbumes y coleccionistas. Abajo algunas imágenes de lo realizado para álbumes.
 
 Cambios NetworkServiceAdapter
-<img src="images/sprint2avance/networkservice.jpg">
+<img src="images/sprint2avance/networkservice.JPG">
 
 Cambios Repository
-<img src="images/sprint2avance/repository.jpg">
+<img src="images/sprint2avance/repository.JPG">
 
 Cambios viewmodels
-<img src="images/sprint2avance/viewmodelrefreshdata.jpg">
+<img src="images/sprint2avance/viewmodelrefreshdata.JPG">
