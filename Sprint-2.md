@@ -2,7 +2,7 @@
 https://uniandes-my.sharepoint.com/:w:/g/personal/c_almeidam_uniandes_edu_co/EcP-t5HfCA5OiRkT6OF-0DYB0QCWhAdK06EG8cJzJUBmJg?e=FkArVx
 
 ## Reunion del equipo sprint 2 semana 6
-
+https://www.youtube.com/watch?v=WHAbS0myTl4
 
 ## Link a documento con la estrategia de pruebas
 https://uniandes-my.sharepoint.com/:w:/g/personal/c_almeidam_uniandes_edu_co/ESG-Sd20GZNNtakyP3W-VS8BVjRL2hDQ3wZhtWffQJp6EQ?e=v4c8jn
