@@ -22,4 +22,5 @@ Se utiliza un sharedpreference con el fin de qué la aplicación se pueda correr
 
 Para el caso de los tracks los cuales si se actualizan regularmente utilizamos una estrategia que es primero validar que haya red puede ser de wifi o red de datos después de validar si hay esta red si la encuentra entonces va hacer la actualización del cache en el caso de que no tenga acceso a la red va a validar si  dentro de la memoria caché tiene esa información, de no tenerla va a entregarnos una lista vacía, de encontrarlo traer a la lista del cache de esa forma se asegura que el aplicativo no nos genere una application no respond y soporte escenarios fuera de linea. 
 
+<img src="images/sprint3avance/tracksrepositoryget.JPG">
 <img src="images/sprint3avance/cachemanager.JPG">
