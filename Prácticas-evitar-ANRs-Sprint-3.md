@@ -16,10 +16,11 @@ Cambios viewmodels
 <img src="images/sprint3avance/viewmodelrefreshdataget.JPG">
 <img src="images/sprint3avance/viewmodelrefreshdatapost.JPG">
 
-# SharedPreferences 
+# Cachig
 
 Se utiliza un sharedpreference con el fin de qué la aplicación se pueda correr sin necesidad de acceder a la red se hizo este cambio debido al que al ejecutar la aplicación sin wifi o sin red móvil podíamos evidenciar que el aplicativo no respondía se bloqueaba y se cerraba inmediatamente. 
 
 Para el caso de los tracks los cuales si se actualizan regularmente utilizamos una estrategia que es primero validar que haya red puede ser de wifi o red de datos después de validar si hay esta red si la encuentra entonces va hacer la actualización del cache en el caso de que no tenga acceso a la red va a validar si  dentro de la memoria caché tiene esa información, de no tenerla va a entregarnos una lista vacía, de encontrarlo traer a la lista del cache de esa forma se asegura que el aplicativo no nos genere una application no respond y soporte escenarios fuera de linea. 
 
 <img src="images/sprint3avance/cachemanager.JPG">
+<img src="images/sprint3avance/tracksrepositoryget.JPG">
