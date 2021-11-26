@@ -16,7 +16,7 @@ Cambios viewmodels
 <img src="images/sprint3avance/viewmodelrefreshdataget.JPG">
 <img src="images/sprint3avance/viewmodelrefreshdatapost.JPG">
 
-# SharedPreferences 
+# Cachig
 
 Se utiliza un sharedpreference con el fin de qué la aplicación se pueda correr sin necesidad de acceder a la red se hizo este cambio debido al que al ejecutar la aplicación sin wifi o sin red móvil podíamos evidenciar que el aplicativo no respondía se bloqueaba y se cerraba inmediatamente. 
 
