@@ -10,7 +10,9 @@ Al ejecutarla, nos reporta el siguiente resultado.
 Tenemos dos strings que ya no se usan, el de cancelar y fecha edición por lo cual se eliminan.
 
 <img src="images/sprint3avance/stringsnousados.JPG"> 
+<img src="images/sprint3avance/stringsnousados2.JPG"> 
 
 También encontramos un linearlayout anidado que es innecesario, por lo cual transferimos la responsabilidad al padre.
 
 <img src="images/sprint3avance/linearlayout.JPG"> 
+<img src="images/sprint3avance/linearlayout2.JPG"> 
