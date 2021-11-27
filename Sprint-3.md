@@ -1,5 +1,5 @@
 ## Reunion del equipo sprint 3 semana 7
-https://uniandes-my.sharepoint.com/:v:/g/personal/c_almeidam_uniandes_edu_co/EeHP0mrlwi9FqWnDkyY5aDABHy-FQuhJ-cfHQCq3rYRGdw?e=DU4rDJ
+https://uniandes-my.sharepoint.com/:v:/g/personal/c_almeidam_uniandes_edu_co/EWC2SvqMYcREi5YePmVVlUcBiOTaN-ytZaVf3EKTZC0Kkg?e=lVOgfr
 
 
 ## Reunion del equipo sprint 3 semana 8
