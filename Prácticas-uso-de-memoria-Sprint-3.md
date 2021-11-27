@@ -29,5 +29,5 @@ En el Network Service adapter teníamos dos funciones especializadas para post r
 <img src="images/sprint3avance/nuevopostrequest.JPG">
 
 # Adaptar consumo de memoria
-Se agrega 
+Se agrega una función para que aún cuando la aplicación no esté con memoria baja,haga un trim de memoria baja, esto con el fin de liberar memoria y evitar OOM.
 <img src="images/sprint3avance/getmemoryinfo.JPG">
