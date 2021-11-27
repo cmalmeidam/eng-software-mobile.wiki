@@ -24,7 +24,7 @@ https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EQB
 ***
 
 ### Diagrama de Componentes
-<img src="images/sprin3avance/componentdiagramv3.jpg">
+<img src="images/sprint3avance/componentdiagramav3.jpg">
 
 
 ***
