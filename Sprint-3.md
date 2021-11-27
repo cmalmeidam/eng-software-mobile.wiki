@@ -14,7 +14,7 @@ https://uniandes-my.sharepoint.com/:x:/g/personal/c_almeidam_uniandes_edu_co/Ed_
 https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EQBu7tVHmbFAnNXTKP6nttEBDJLVs8bXON4WPzIudZTOFw?e=Xr5pQM
 
 ### Diagrama de Clases
-<img src="images/sprint3avance/classdiagram.JPG">
+<img src="images/sprint3avance/ClassDiagram.JPG">
 
 ***
 
