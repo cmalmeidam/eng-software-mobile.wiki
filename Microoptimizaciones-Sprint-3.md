@@ -23,3 +23,6 @@ Se encuentra una declaración en un xml que no se usa.
 
 Se eliminan algunas variables no usadas.
 <img src="images/sprint3avance/variablenousada.JPG"> 
+
+Finalmente se encuentran imports no necesarios.
+<img src="images/sprint3avance/imports.JPG"> 
