@@ -20,3 +20,10 @@ También encontramos un linearlayout anidado que es innecesario, por lo cual tra
 Se encuentra una declaración en un xml que no se usa.
 <img src="images/sprint3avance/declaracionxml.JPG"> 
 <img src="images/sprint3avance/declaracionxml2.JPG"> 
+
+Se eliminan algunas variables no usadas.
+<img src="images/sprint3avance/variablenousada.JPG"> 
+
+Finalmente se encuentran imports no necesarios.
+<img src="images/sprint3avance/imports.JPG"> 
+<img src="images/sprint3avance/imports2.JPG"> 
