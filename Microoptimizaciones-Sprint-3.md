@@ -27,3 +27,6 @@ Se eliminan algunas variables no usadas.
 Finalmente se encuentran imports no necesarios.
 <img src="images/sprint3avance/imports.JPG"> 
 <img src="images/sprint3avance/imports2.JPG"> 
+
+Se corrigen algunos constructores redundantes.
+<img src="images/sprint3avance/constructorredundante.JPG">
