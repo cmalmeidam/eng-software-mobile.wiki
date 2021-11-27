@@ -8,3 +8,5 @@ Al ejecutarla, nos reporta el siguiente resultado.
 <img src="images/sprint2avance/lintandroid.JPG"> 
 
 Tenemos dos strings que ya no se usan, el de cancelar y fecha edición por lo cual se eliminan.
+
+<img src="images/sprint2avance/stringsnousados.JPG"> 
