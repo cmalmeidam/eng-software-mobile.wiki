@@ -27,3 +27,7 @@ En el Network Service adapter teníamos dos funciones especializadas para post r
 
 <img src="images/sprint3avance/antiguopostrequest.JPG">
 <img src="images/sprint3avance/nuevopostrequest.JPG">
+
+# Adaptar consumo de memoria
+Se agrega 
+<img src="images/sprint3avance/getmemoryinfo.JPG">
