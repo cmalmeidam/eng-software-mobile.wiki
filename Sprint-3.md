@@ -1,5 +1,5 @@
 ## Reunion del equipo sprint 3 semana 7
-https://youtu.be/azefZ62ppu8
+https://www.youtube.com/watch?v=azefZ62ppu8
 
 ## Reunion del equipo sprint 3 semana 8
 
