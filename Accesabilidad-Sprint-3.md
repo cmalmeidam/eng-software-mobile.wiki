@@ -20,6 +20,7 @@ Cambiamos en el toolbar el nombre de álbumes, artistas y coleccionistas a lista
 
 [540,210][1038,485]
 El texto hablado de este elemento en el que se puede hacer clic: "Angles, Angles, Classical" es idéntico al de otros 3 elementos.
+cambiamos la descripción del nombre del álbum a imagen del álbum para que la descripción de la imagen sea diferente, esto lo hicimos para el detalle de álbum, lista de artista y detalle de artista.
 
 Excluímos el género de la lista.
 
