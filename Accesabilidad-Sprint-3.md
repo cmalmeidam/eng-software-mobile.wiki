@@ -23,3 +23,9 @@ El texto hablado de este elemento en el que se puede hacer clic: "Angles, Angles
 
 Excluímos el género de la lista.
 
+3. Relación contraste en los formularios
+
+com.example.vinilosandroid:id/txtTrackName
+La relación de contraste del texto del elemento es 2.68. Esta cifra se basa en una estimación del color #9E9E9E del primer plano y del color #FFFFFF del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+<img src="images/sprint3avance/asociarantes.JPG">
