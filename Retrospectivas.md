@@ -14,7 +14,7 @@ https://miro.com/app/board/o9J_lkDgSAQ=/?invite_link_id=746727913752
 
 # Retrospectiva Sprint 2
 ## Video
-https://youtu.be/mDwfTauV5bQ
+https://www.youtube.com/watch?v=mDwfTauV5bQ
 
 ## Documento
 https://miro.com/app/board/o9J_lhJN5cg=/?invite_link_id=378826239687
