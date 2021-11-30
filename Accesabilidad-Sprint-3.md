@@ -51,3 +51,10 @@ Finalmente se vuelve a ejecutar el accesability checker y encontró 0 problemas 
 En el siguiente enlace se pueden ver los resultados.
 
 https://uniandes-my.sharepoint.com/:f:/g/personal/c_almeidam_uniandes_edu_co/EhsO3lLze2BBk38ChfpaDxkB9JsSzJGR7OhvxaA7y8mulw?e=56F4cN
+
+## Talkback
+
+Se ejecutó el talback en un teléfono y se empezaron a leer todas las vistas y a hacer pruebas funcionales de todas las historias de usuario para identificar problemas con el screenreader que no se identician con el accesibility checker.
+Allí encontramos que al ingresar a los fragmentos no lee el título del mismo, por lo cual procedimos a identificarlos, ingresando en todos los onViewCreated un binding.root.announceForAccessibility(getString(R.string....)) con el fin de que se pueda indicar al usuario donde está situado en la aplicación.
+
+<img src="images/sprint3avance/lecturatitulo.JPG">
