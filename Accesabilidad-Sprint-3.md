@@ -14,8 +14,11 @@ com.example.vinilosandroid:id/collectorFragment
 El texto hablado de este elemento en el que se puede hacer clic: "Coleccionistas" es idéntico al de otros 2 elementos.
 
 Cambiamos en el toolbar el nombre de álbumes, artistas y coleccionistas a lista de álbumes, artistas y coleccionistas con el fin de que los nombres no sean idénticos. 
+
 <img src="images/sprint3avance/albumesantes.JPG">
+
 ## Corrección
+
 <img src="images/sprint3avance/albumesdespues.JPG">
 
 2. Repetido Nombres y género en las lista de álbumes
@@ -25,8 +28,11 @@ El texto hablado de este elemento en el que se puede hacer clic: "Angles, Angles
 cambiamos la descripción del nombre del álbum a imagen del álbum para que la descripción de la imagen sea diferente, esto lo hicimos para el detalle de álbum, lista de artista, detalle de artista y detalle de coleccionista
 
 Excluímos el género de la lista.
+
 <img src="images/sprint3avance/coleccionistaantes.JPG">
+
 ## Corrección
+
 <img src="images/sprint3avance/coleccionistadespues.JPG">
 
 3. Relación contraste en los formularios
@@ -35,6 +41,7 @@ com.example.vinilosandroid:id/txtTrackName
 La relación de contraste del texto del elemento es 2.68. Esta cifra se basa en una estimación del color #9E9E9E del primer plano y del color #FFFFFF del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4.50 para textos de pequeño tamaño o a 3.00 para textos de gran tamaño. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
 
 <img src="images/sprint3avance/asociarsantes.JPG">
+
 <img src="images/sprint3avance/asociardespues.JPG">
 
 cambiamos el color default del edittext a un color más oscuro #535153 para que aumente el contraste.
