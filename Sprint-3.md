@@ -2,6 +2,7 @@
 https://www.youtube.com/watch?v=azefZ62ppu8
 
 ## Reunion del equipo sprint 3 semana 8
+https://youtu.be/bVdCCr_ug6k
 
 
 ## Link a documento con la estrategia de pruebas
