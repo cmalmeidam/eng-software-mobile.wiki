@@ -42,7 +42,7 @@ La relación de contraste del texto del elemento es 2.68. Esta cifra se basa en 
 
 <img src="images/sprint3avance/asociarsantes.JPG">
 
-<img src="images/sprint3avance/asociardespues.JPG">
+<img src="images/sprint3avance/asociarsdespues.JPG">
 
 cambiamos el color default del edittext a un color más oscuro #535153 para que aumente el contraste.
 
