@@ -58,3 +58,5 @@ Se ejecutó el talback en un teléfono y se empezaron a leer todas las vistas y 
 Allí encontramos que al ingresar a los fragmentos no lee el título del mismo, por lo cual procedimos a identificarlos, ingresando en todos los onViewCreated un binding.root.announceForAccessibility(getString(R.string....)) con el fin de que se pueda indicar al usuario donde está situado en la aplicación.
 
 <img src="images/sprint3avance/lecturatitulo.JPG">
+
+E
