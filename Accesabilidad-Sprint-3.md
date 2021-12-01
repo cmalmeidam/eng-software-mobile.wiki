@@ -59,4 +59,18 @@ Allí encontramos que al ingresar a los fragmentos no lee el título del mismo, 
 
 <img src="images/sprint3avance/lecturatitulo.JPG">
 
-E
+Se identifica que cuando entra a un fragmento que tiene in spinner el no lee el nombre del fragmento sino el primer dato del dropdown, no pudimos identificar como solucionarlo, lo reportamos como un issue para siguientes iteraciones.
+
+Finalmente en crear album el input text fecha de lanzamiento tiene un hint dd/mm/yyyy el cual el reader lo lee inaudible por lo cual se cambia el hint a dia/mes/año.
+
+<img src="images/sprint3avance/fecha.JPG">
+
+También identiicamos que las descripciones de los contenidos de los botones no eran adecuados por lo cual lo cambiamos a un texto más descriptivo
+
+<img src="images/sprint3avance/contentboton.JPG">
+
+## Lint
+
+Al ejecutar el analizador de lint este no encontró ningún problema de accesabilidad.
+
+<img src="images/sprint3avance/lintacces.JPG">
