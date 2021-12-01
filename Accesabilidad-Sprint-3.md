@@ -68,3 +68,9 @@ Finalmente en crear album el input text fecha de lanzamiento tiene un hint dd/mm
 También identiicamos que las descripciones de los contenidos de los botones no eran adecuados por lo cual lo cambiamos a un texto más descriptivo
 
 <img src="images/sprint3avance/contentboton.JPG">
+
+## Lint
+
+Al ejecutar el analizador de lint este no encontró ningún problema de accesabilidad.
+
+<img src="images/sprint3avance/lintacces.JPG">
