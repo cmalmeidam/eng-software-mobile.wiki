@@ -64,3 +64,7 @@ Se identifica que cuando entra a un fragmento que tiene in spinner el no lee el 
 Finalmente en crear album el input text fecha de lanzamiento tiene un hint dd/mm/yyyy el cual el reader lo lee inaudible por lo cual se cambia el hint a dia/mes/año.
 
 <img src="images/sprint3avance/fecha.JPG">
+
+También identiicamos que las descripciones de los contenidos de los botones no eran adecuados por lo cual lo cambiamos a un texto más descriptivo
+
+<img src="images/sprint3avance/contentboton.JPG">
