@@ -25,6 +25,9 @@ Para el caso de los tracks los cuales si se actualizan regularmente utilizamos u
 <img src="images/sprint3avance/cachemanager.JPG">
 <img src="images/sprint3avance/tracksrepositoryget.JPG">
 
+# Imagen almacenada
+
+
 # Error Monkey
 
 Se evidenciaba al ejecutar un monkey errores aleatorios durante la navegación de fragmentos que paraban la ejecución del monkey, como se ve a continuación:
