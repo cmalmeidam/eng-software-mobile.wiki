@@ -1,7 +1,7 @@
 # Descripción de elementos gráficos 
 
 Se cuida que todas las imágenes dentro del aplicativo tengan un contenido descriptivo que pueda ser leído a través de un lector de pantalla esto con el fin de poder aplicar imagen a texto. 
-<img src="images/sprint3avance/imagendescricpion.JPG">
+<img src="images/sprint3avance/imagendescripcion.JPG">
 
 También se evita que hayan más de un recurso en la pantalla que tenga él mismo contenido ya que eso puede ser causar confusión al usuario. 
 <img src="images/sprint3avance/imagencontenido.JPG">
