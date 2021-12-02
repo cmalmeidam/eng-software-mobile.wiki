@@ -7,8 +7,6 @@ Como se puede observar en las imagenes, esto nos ayudó a que las clases disminu
 <img src="images/sprint3avance/crearalbumantesoptimizarprofilerantes.JPG">
 <img src="images/sprint3avance/crearalbumantesoptimizarprofilerdespues.JPG">
 
-Haciendo los cambios realizados Se puede observar que las clases se redujeron de 1278 a 1244 Esto se atribuye a los cambios realizados en la creación de objetos en el álbum fragment. 
-<img src="images/sprint3avance/crearalbumantesoptimizarprofilerantes.JPG">
 El uso de cpu al principio de la aplicación se redujo de 55 a 33 threads con un consumo promedio del apps del 0% esto muestra la optimización te lo hizo de la CPU. 
 
 <img src="images/sprint3avance/iniciocpusamsungdespues.JPG">
