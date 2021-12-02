@@ -7,10 +7,11 @@ Como se puede observar en las imagenes, esto nos ayudó a que las clases disminu
 <img src="images/sprint3avance/crearalbumantesoptimizarprofilerantes.JPG">
 <img src="images/sprint3avance/crearalbumantesoptimizarprofilerdespues.JPG">
 
-El uso de cpu al principio de la aplicación se redujo de 55 a 33 threads con un consumo promedio del apps del 0% esto muestra la optimización te lo hizo de la CPU. 
+El uso de cpu al principio de la aplicación se redujo de 55 a 33 threads con un consumo promedio del apps del 0% esto muestra la optimización de la CPU, sto se debe a que no hay llamados al rest cuando inicia la aplicación. 
 
 <img src="images/sprint3avance/iniciocpusamsungdespues.JPG">
 <img src="images/sprint3avance/iniciomemoriasamsungdespues.JPG">
+
 También podemos observar que el consumo de red desaparece al momento de abrir la aplicación esto debido al cambio realizado para que se almacene el caché cuando se hace un cambio o se agrega un álbum en lugar de hacer llamados cada vez que entra al fragmento del álbum 
 <img src="images/sprint3avance/inicioredsamsungdespues.JPG">
 
