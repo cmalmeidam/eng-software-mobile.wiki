@@ -43,8 +43,4 @@ Para evitar que el monkey finalizará su ejecución, se creó una función auxil
 
 Se reemplezaron todos los métodos de navegación existentes por navigateSafe en las siguientes clases:
 
-AlbumDetailFragment.kt
-AlbumFragment.kt
-AlbumsAdapter.kt
-CollectorsAdapter.kt
-MusiciansAdapter.kt
+AlbumDetailFragment.kt, AlbumFragment.kt, AlbumsAdapter.kt, CollectorsAdapter.kt, MusiciansAdapter.kt
