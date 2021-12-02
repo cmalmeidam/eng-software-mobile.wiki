@@ -24,3 +24,27 @@ Para el caso de los tracks los cuales si se actualizan regularmente utilizamos u
 
 <img src="images/sprint3avance/cachemanager.JPG">
 <img src="images/sprint3avance/tracksrepositoryget.JPG">
+
+# Error Monkey
+
+Se evidenciaba al ejecutar un monkey errores aleatorios durante la navegación de fragmentos que paraban la ejecución del monkey, como se ve a continuación:
+
+<img src="images/sprint3avance/safenavigation_pre1.jpg">
+
+<img src="images/sprint3avance/safenavigation_pre2.jpg">
+
+Para evitar que el monkey finalizará su ejecución, se creó una función auxiliar que ignorará ese error asociado a dar click a dos links al mismo tiempo, de la siguiente forma:
+
+<img src="images/sprint3avance/safenavigation_post1.jpg">
+
+<img src="images/sprint3avance/safenavigation_post2.jpg">
+
+<img src="images/sprint3avance/safenavigation_post3.jpg">
+
+Se reemplezaron todos los métodos de navegación existentes por navigateSafe en las siguientes clases:
+
+AlbumDetailFragment.kt
+AlbumFragment.kt
+AlbumsAdapter.kt
+CollectorsAdapter.kt
+MusiciansAdapter.kt
