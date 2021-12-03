@@ -27,6 +27,9 @@ Para el caso de los tracks los cuales si se actualizan regularmente utilizamos u
 
 # Imagen almacenada
 
+En el detalle de coleccionista se puede observar que hay una imagen que aunque es la misma siempre se está trayendo de una url , por lo cual consume red y cpu al traerla. Esta imagen se puede almacenar como imagen vector para que lo consulte de la aplicación y no la tenga que traer y transformar siempre.
+<img src="images/sprint3avance/colectorimagen.JPG">
+<img src="images/sprint3avance/colectorimagen2.JPG">
 
 # Error Monkey
 
