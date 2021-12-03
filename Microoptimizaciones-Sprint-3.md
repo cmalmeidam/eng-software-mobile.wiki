@@ -17,6 +17,14 @@ También encontramos un linearlayout anidado que es innecesario, por lo cual tra
 <img src="images/sprint3avance/linearlayout.JPG"> 
 <img src="images/sprint3avance/linearlayout2.JPG"> 
 
+Esto también se encuentra en el detalle del coleccionista, donde hay varios layouts anidados, por lo cual se cambia a un constraint layout para evitar tantos layouts y así reducir el consumo.
+
+<img src="images/sprint3avance/linearlayout3.JPG"> 
+<img src="images/sprint3avance/linearlayout4.JPG"> 
+
+También se encuentra un repintado en el collector detail fragment a blanco el cual se retira.
+<img src="images/sprint3avance/repintado.JPG"> 
+
 Se encuentra una declaración en un xml que no se usa.
 <img src="images/sprint3avance/declaracionxml.JPG"> 
 <img src="images/sprint3avance/declaracionxml2.JPG"> 
@@ -30,3 +38,5 @@ Finalmente se encuentran imports no necesarios.
 
 Se corrigen algunos constructores redundantes.
 <img src="images/sprint3avance/redundantconstructor.JPG">
+
+
