@@ -31,3 +31,10 @@ En el Network Service adapter teníamos dos funciones especializadas para post r
 # Adaptar consumo de memoria
 Se agrega una función para que aún cuando la aplicación no esté con memoria baja,haga un trim de memoria baja, esto con el fin de liberar memoria y evitar OOM.
 <img src="images/sprint3avance/getmemoryinfo.JPG">
+
+# Cerrar corrutinas 
+Se estaban dejando abiertas corrutinas las cuales hacían llamados constantes a la red, por lo cual se agregó un cancelAndJoin job, para asegurar que esta corrutina se cierra y no siga consumiendo recursos luego de consumida.
+<img src="images/sprint3avance/cancelandjoin.JPG">
+
+
+
