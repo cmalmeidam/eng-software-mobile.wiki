@@ -69,8 +69,14 @@ También identiicamos que las descripciones de los contenidos de los botones no 
 
 <img src="images/sprint3avance/contentboton.JPG">
 
+## Robo
+Robo de testlab nos indicó un warning weak para mejorar el ratio de contratse en la barra de navegación por lo cual se aclara para mejorar el contraste.
+<img src="images/sprint3avance/ratio.JPG">
+<img src="images/sprint3avance/ratio2.JPG">
+
 ## Lint
 
 Al ejecutar el analizador de lint este no encontró ningún problema de accesabilidad.
 
 <img src="images/sprint3avance/lintacces.JPG">
+
