@@ -2,7 +2,6 @@
 
 Se corre la aplicación en un Samsung S 9 plus el cual tiene 6 gigas de RAM y 64 gigas de almacenamiento se ejecutan las siguientes pruebas se abre la aplicación se ingresa al album buscando a América se revisa el detalle luego se entra al botón tracks allí se ingresa el track todos vuelven con 2 minutos y 5 segundos se crea el track se regresa se va al botón crear álbum se crea el álbum buen día se ingresa a la descripción la URL,l la fecha se va a crear album se valida que esté dentro de los álbumes referencia, se va al panel de artistas se valida el detalle del artista luego se va a coleccionistas y se validó detalle coleccionista. 
 
-## Cambio realizado en AlbumFragment
 Se revisó la mejora del consumo de memoria en el momento de abrir la aplicación en el dispositivo Samsumg antes y después de realizar el cambio de la funcion de create albumbotom desde onViewCreated a onActivityCreated.
 Como se puede observar en las imagenes, esto nos ayudó a que las clases disminuyeran desde 1954 a 1890 al momento de iniciar la aplicación los allocations pasaron de 106927 a 54763 y por último el tamaño de la memoria retenida pasó de 36014501 a 31918133 lo cual representó una mejora significativa en el uso de la memoria.
 
