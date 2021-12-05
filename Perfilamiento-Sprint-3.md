@@ -26,4 +26,32 @@ Queremos resaltar que los llamados de red solo se realizan cuando se requieren l
 Por último se puede observar que al finalizar la navegación después de recorrer todas las historias en todas las funcionalidades podemos ver que no hay leaks reportados solamente hay 1856 clases y la memoria retenida es de 33,100,000 esto debido a la solicitud realizada para el manejo de memoria lo cual hace que no se acumule tanta basura en la memoria y libere memoria regularmente esto ayudará para que la aplicación no genere out of memory errors. 
 <img src="images/sprint3avance/finsamsungdespues.JPG">
 
+# ZTE Blade A3 2020
+
+Se hace pruebas en un teléfono ZTE Blade A3 version 2020, El cual tiene un sistema operativo Android 9 1 gigabyte de memoria RAM y 32 gigas de almacenamiento. 
+
+En este dispositivo se corren las mismas pruebas en el mismo orden del anterior con el fin de validar cuál es el comportamiento de la aplicación bajo unas circunstancias con recursos reducidos.
+
+<img src="images/sprint3avance/iniciozte.JPG">
+Se puede observar que este dispositivo inicia con 1254 clases y 11 millones de memoria retenida lo cual se explica teniendo en cuenta que tiene una capacidad reducida en contraste con el Samsung S 9. 
+
+<img src="images/sprint3avance/inicioztememoria.JPG">
+ 
+
+No ha llamado la red al inicio de la aplicación debido a las políticas de manejo de caché. 
+<img src="images/sprint3avance/inicioredzte.JPG">
+
+ 
+
+Al ingresar a los tracks se ve un llamado de red luego al crear el track se vuelve a haber llamado de red esto no impacta el funcionamiento del dispositivo y luego de hacer el verificar la memoria se puede observar que la memoria retenía subió de 11 a 18 millones no hay leaks de memoria cómo se  reportan en el Samsung .
+
+ <img src="images/sprint3avance/creartrackzte.JPG">
+ <img src="images/sprint3avance/memoriaztetrack.JPG">
+
+Evidencia con uso de zpu del 50% lo cual es alto teniendo en cuenta que no se están utilizando llamadas a apis pero se pueden observar 53 hilos abiertos de ejecución. 
+<img src="images/sprint3avance/cpuzte.JPG">
+
+Se puede observar que al final de la revisión luego de ejecutar todas las pruebas podemos evidenciar una memoria retenida de 15 millones con 1491 clases comparado contra la iteracción antes de hacer todos los cambios el cual reportaba 2600 clases con 30 millones esto muestra una mejora significativa en el uso de los recursos de la aplicación debido a los cambios ya mencionados anteriormente. 
+
+ <img src="images/sprint3avance/ztememoriafinal.JPG">
 
