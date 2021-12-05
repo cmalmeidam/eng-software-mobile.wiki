@@ -51,7 +51,9 @@ Al ingresar a los tracks se ve un llamado de red luego al crear el track se vuel
 Evidencia con uso de zpu del 50% lo cual es alto teniendo en cuenta que no se están utilizando llamadas a apis pero se pueden observar 53 hilos abiertos de ejecución. 
 <img src="images/sprint3avance/cpuzte.JPG">
 
-Se puede observar que al final de la revisión luego de ejecutar todas las pruebas podemos evidenciar una memoria retenida de 15 millones con 1491 clases comparado contra la iteracción antes de hacer todos los cambios el cual reportaba 2600 clases con 30 millones esto muestra una mejora significativa en el uso de los recursos de la aplicación debido a los cambios ya mencionados anteriormente. 
+Se puede observar que al final de la revisión luego de ejecutar todas las pruebas podemos evidenciar una memoria retenida de 15 millones con 1491 clases comparado contra la iteracción antes de hacer todos los cambios el cual reportaba 1632 clases con 16 millones esto muestra una mejora significativa en el uso de los recursos de la aplicación debido a los cambios ya mencionados anteriormente. 
 
+ <img src="images/sprint3avance/zteantes.JPG">
  <img src="images/sprint3avance/ztememoriafinal.JPG">
+
 
