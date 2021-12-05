@@ -20,6 +20,10 @@ Se puede observar que después de los cambios realizados en el crear algo separa
 <img src="images/sprint3avance/crearmemoriasamsungantes.JPG">
 <img src="images/sprint3avance/crearmemoriasamsungdespues.JPG">
 
+Queremos resaltar que los llamados de red solo se realizan cuando se requieren lo cual optimiza el consumo de recursos y evita ANR y OOM.
+<img src="images/sprint3avance/consumoredsamgsung.JPG">
+
 Por último se puede observar que al finalizar la navegación después de recorrer todas las historias en todas las funcionalidades podemos ver que no hay leaks reportados solamente hay 1856 clases y la memoria retenida es de 33,100,000 esto debido a la solicitud realizada para el manejo de memoria lo cual hace que no se acumule tanta basura en la memoria y libere memoria regularmente esto ayudará para que la aplicación no genere out of memory errors. 
 <img src="images/sprint3avance/finsamsungdespues.JPG">
+
 
