@@ -33,6 +33,7 @@ Se hace pruebas en un teléfono ZTE Blade A3 version 2020, El cual tiene un sist
 En este dispositivo se corren las mismas pruebas en el mismo orden del anterior con el fin de validar cuál es el comportamiento de la aplicación bajo unas circunstancias con recursos reducidos.
 
 <img src="images/sprint3avance/iniciozte.JPG">
+Se puede observar que al tener la estrategia de manejo de memoria, cuando esta intenta subir más de lo permitido inmediatamente orden un garbage collector con el fin de evitar OOM.
 Se puede observar que este dispositivo inicia con 1254 clases y 11 millones de memoria retenida lo cual se explica teniendo en cuenta que tiene una capacidad reducida en contraste con el Samsung S 9. 
 
 <img src="images/sprint3avance/inicioztememoria.JPG">
