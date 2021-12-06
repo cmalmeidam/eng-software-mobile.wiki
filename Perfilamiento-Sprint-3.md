@@ -59,7 +59,9 @@ Se puede observar que al final de la revisión luego de ejecutar todas las prueb
 
 # Samsung Galaxy A71 
 
-Se ejecutan las pruebas en un dispositivo Samsung Galaxy A71 que tiene una versión de Android 11 una memoria de 128 gigas y una RAM de una 6 GB. Se identifica uso de CPU del 20% al iniciar la aplicativo una memoria del 65.4 la que incrementa cuando carga el aplicativo completamente a 214 megas el uso que se produce mantiene un 25% cuando se inicia navegar y se pasa entre pantallas ahí consumo de red cada vez que navega entre pantallas. 
+Se ejecutan las pruebas en un dispositivo Samsung Galaxy A71 que tiene una versión de Android 11 una memoria de 128 gigas y una RAM de una 6 GB. Se identifica uso de CPU del 20% al iniciar la aplicativo una memoria del 65.4 la que incrementa cuando carga el aplicativo completamente a 214 megas el uso que se produce mantiene un 25% cuando se inicia navegar.
+
+Se puede analizar que al tener más capacidades este dispositivo, la memoria usada se incrementa con relación a los dispositivos anteriores donde en el ZTE era de 64 MB y el samsung 130 MB. 
 
 Este es el estado de la aplicación al abrirla. 
 
@@ -69,12 +71,17 @@ En este dispositivo, desde el comienzo se está optimizando la aplicación, incl
 
 <img src="images/sprint3avance/memoriainiciogalaxy2.JPG">
 
-<img src="images/sprint3avance/memoriainiciogalaxy3.JPG">
 
 Se ve un incremento considerable en el tamaño retenido al entrar al detalle del álbum que no tiene su imagen guardada en memoria caché, en particular un aumento de dos millones en el bitmap. 
 
+<img src="images/sprint3avance/memoriainiciogalaxy3.JPG">
 
 
+Se puede observar un consumo de memoria alto en el arranque de la app, esto corresponde a la renderización de las imágenes por parte de Glide, este es controlado por el garbage collector y la estrategia de manejo de memoria, los cuales de no existir podriamos tener OMM.
 
+<img src="images/sprint3avance/consumos.JPG">
 
+Se puede observar los llamados de red después de crear un track los cuales descienden y se cierran al terminar el llamado esto teniendo como base los viewmodelScope de las corrutinas.
+
+<img src="images/sprint3avance/red.JPG">
 
