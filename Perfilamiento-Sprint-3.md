@@ -33,6 +33,7 @@ Se hace pruebas en un teléfono ZTE Blade A3 version 2020, El cual tiene un sist
 En este dispositivo se corren las mismas pruebas en el mismo orden del anterior con el fin de validar cuál es el comportamiento de la aplicación bajo unas circunstancias con recursos reducidos.
 
 <img src="images/sprint3avance/iniciozte.JPG">
+Se puede observar que al tener la estrategia de manejo de memoria, cuando esta intenta subir más de lo permitido inmediatamente orden un garbage collector con el fin de evitar OOM.
 Se puede observar que este dispositivo inicia con 1254 clases y 11 millones de memoria retenida lo cual se explica teniendo en cuenta que tiene una capacidad reducida en contraste con el Samsung S 9. 
 
 <img src="images/sprint3avance/inicioztememoria.JPG">
@@ -55,5 +56,25 @@ Se puede observar que al final de la revisión luego de ejecutar todas las prueb
 
  <img src="images/sprint3avance/zteantes.JPG">
  <img src="images/sprint3avance/ztememoriafinal.JPG">
+
+# Samsung Galaxy A71 
+
+Se ejecutan las pruebas en un dispositivo Samsung Galaxy A71 que tiene una versión de Android 11 una memoria de 128 gigas y una RAM de una 6 GB. Se identifica uso de CPU del 20% al iniciar la aplicativo una memoria del 65.4 la que incrementa cuando carga el aplicativo completamente a 214 megas el uso que se produce mantiene un 25% cuando se inicia navegar y se pasa entre pantallas ahí consumo de red cada vez que navega entre pantallas. 
+
+Este es el estado de la aplicación al abrirla. 
+
+<img src="images/sprint3avance/memoriainiciogalaxy.JPG">
+
+En este dispositivo, desde el comienzo se está optimizando la aplicación, incluyendo el uso de memoria caché. A continuación, se muestra el estado de la aplicación al detallar dos álbumes diferentes, el primero que ya se había visto anteriormente para que se guardará en caché la imagen, y el segundo abierto por primera vez en el dispositivo: 
+
+<img src="images/sprint3avance/memoriainiciogalaxy2.JPG">
+
+<img src="images/sprint3avance/memoriainiciogalaxy3.JPG">
+
+Se ve un incremento considerable en el tamaño retenido al entrar al detalle del álbum que no tiene su imagen guardada en memoria caché, en particular un aumento de dos millones en el bitmap. 
+
+
+
+
 
 
