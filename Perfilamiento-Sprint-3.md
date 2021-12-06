@@ -77,6 +77,11 @@ Se ve un incremento considerable en el tamaño retenido al entrar al detalle del
 <img src="images/sprint3avance/memoriainiciogalaxy3.JPG">
 
 
+Se puede observar un consumo de memoria alto en el arranque de la app, esto corresponde a la renderización de las imágenes por parte de Glide, este es controlado por el garbage collector y la estrategia de manejo de memoria, los cuales de no existir podriamos tener OMM.
 
+<img src="images/sprint3avance/consumos.JPG">
 
+Se puede observar los llamados de red después de crear un track los cuales descienden y se cierran al terminar el llamado esto teniendo como base los viewmodelScope de las corrutinas.
+
+<img src="images/sprint3avance/red.JPG">
 
